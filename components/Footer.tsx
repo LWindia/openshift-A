@@ -52,7 +52,7 @@ export default function Footer() {
 
         {/* Mobile: Logo + Social centered */}
         <div className="flex flex-col items-center text-center mb-10 sm:hidden">
-          <img src="/LW_4x1-removebg-preview.png" alt="LinuxWorld" className="h-9 w-auto mb-5" />
+          <img src="https://res.cloudinary.com/dj5qsxew9/image/upload/v1783331679/LW-white_kktfvb.png" alt="LinuxWorld" className="h-9 w-auto mb-5" />
           <p className="text-white/35 text-sm leading-relaxed max-w-[280px] mb-6 font-inter">
             World-class live training for enterprise AI by Mr Vimal Daga.
           </p>
@@ -91,7 +91,7 @@ export default function Footer() {
           {/* Brand */}
           <div className="lg:col-span-2">
             <div className="flex items-center gap-2.5 mb-6">
-              <img src="/LW_4x1-removebg-preview.png" alt="LinuxWorld" className="h-8 w-auto" />
+              <img src="https://res.cloudinary.com/dj5qsxew9/image/upload/v1783331679/LW-white_kktfvb.png" alt="LinuxWorld" className="h-8 w-auto" />
             </div>
             <p className="text-white/35 text-sm leading-relaxed max-w-xs mb-8 font-inter">
               World-class live training for enterprise AI — developed and delivered by Mr Vimal Daga, India's most followed tech mentor.

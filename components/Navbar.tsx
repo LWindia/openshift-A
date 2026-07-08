@@ -46,7 +46,7 @@ export default function Navbar() {
         <div className="max-w-[1200px] mx-auto px-8 h-[72px] flex items-center justify-between">
           {/* Logo */}
           <a href="#" className="flex items-center gap-2.5 group">
-            <img src="/LW_4x1-removebg-preview.png" alt="LinuxWorld" className="h-8 w-auto" />
+            <img src="https://res.cloudinary.com/dj5qsxew9/image/upload/v1783331679/LW-white_kktfvb.png" alt="LinuxWorld" className="h-8 w-auto" />
           </a>
 
           {/* Desktop Nav */}

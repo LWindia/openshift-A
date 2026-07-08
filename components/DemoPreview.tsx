@@ -219,7 +219,7 @@ export default function DemoPreview() {
             <div className="relative w-full rounded-2xl overflow-hidden border border-white/[0.08] bg-[#0A0A0A]"
               style={{ boxShadow: '0 24px 64px rgba(0,0,0,0.5)' }}>
               <img
-                src="/component2.png"
+                src="https://res.cloudinary.com/dj5qsxew9/image/upload/v1783510137/component2_isir8i.png"
                 alt="OpenShift AI Platform"
                 className="w-full h-auto object-contain"
               />

@@ -20,7 +20,7 @@ export default function HeroSection() {
       {/* Background Image */}
       <div className="absolute inset-0">
         <img
-          src="/Openshift-AI-2.jpeg"
+          src="https://res.cloudinary.com/dj5qsxew9/image/upload/v1783510135/Openshift-AI-2_euvlvp.jpg"
           alt=""
           className="w-full h-full object-cover lg:object-contain"
         />
