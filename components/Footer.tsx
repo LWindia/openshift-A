@@ -20,7 +20,7 @@ const footerLinks = {
     { label: 'About Vimal Daga', href: '#instructor' },
     { label: 'Testimonials', href: '#' },
     { label: 'FAQ', href: '#faq' },
-    { label: 'Contact', href: 'mailto:info@linuxworld.in' },
+    { label: 'Contact', href: 'https://wa.me/919772201449' },
   ],
 };
 
@@ -147,7 +147,7 @@ export default function Footer() {
           <div className="flex items-center gap-4 sm:gap-6 text-[11px] text-white/20 font-inter">
             <span className="hover:text-white/40 cursor-pointer transition-colors">Privacy</span>
             <span className="hover:text-white/40 cursor-pointer transition-colors">Terms</span>
-            <span className="hover:text-white/40 cursor-pointer transition-colors">Contact</span>
+            <a href="https://wa.me/919772201449" target="_blank" rel="noopener noreferrer" className="hover:text-white/40 cursor-pointer transition-colors">Contact</a>
           </div>
         </div>
       </div>

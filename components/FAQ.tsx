@@ -92,7 +92,7 @@ export default function FAQ() {
           transition: 'opacity 0.6s ease 0.6s, transform 0.6s ease 0.6s',
         }}>
           <p className="text-white/35 text-sm mb-3 font-inter">Still have questions?</p>
-          <a href="mailto:info@linuxworld.in" className="text-[#E10600] font-semibold text-sm hover:underline font-space">
+          <a href="https://wa.me/919772201449" target="_blank" rel="noopener noreferrer" className="text-[#E10600] font-semibold text-sm hover:underline font-space">
             Contact us →
           </a>
         </div>
